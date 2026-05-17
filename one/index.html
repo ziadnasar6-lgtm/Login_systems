@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Portal | Login</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="background-blobs">
+      <div class="blob"></div>
+      <div class="blob"></div>
+    </div>
+
+    <div class="container">
+      <div class="form-card">
+        <div class="toggle-container">
+          <div class="toggle-indicator" id="toggleIndicator"></div>
+          <button id="loginToggle" class="active" onclick="switchForm('login')">
+            Login
+          </button>
+          <button id="registerToggle" onclick="switchForm('register')">
+            Register
+          </button>
+        </div>
+
+        <div class="form-content">
+          <form id="loginForm" onsubmit="handleAuth(event, 'login')">
+            <h2>Welcome Back LAIL</h2>
+            <p>Enter your credentials to access your account</p>
+            <!-- <p></p> -->
+
+            <div class="input-box">
+              <input
+                type="email"
+                id="loginEmail"
+                placeholder="Email Address"
+                required
+              />
+              <i class="ri-mail-line"></i>
+            </div>
+            <div class="input-box">
+              <input type="password" placeholder="Password" required />
+              <i class="ri-lock-line"></i>
+            </div>
+            <button type="submit" class="main-btn">Sign In</button>
+          </form>
+
+          <form
+            id="registerForm"
+            class="hidden"
+            onsubmit="handleAuth(event, 'register')"
+          >
+            <h2>Create Account</h2>
+            <p>Join our elite community today</p>
+            <div class="input-box">
+              <input
+                type="text"
+                id="regName"
+                placeholder="Full Name"
+                required
+              />
+              <i class="ri-user-line"></i>
+            </div>
+            <div class="input-box">
+              <input type="email" placeholder="Email Address" required />
+              <i class="ri-mail-line"></i>
+            </div>
+            <div class="input-box">
+              <input type="password" placeholder="Create Password" required />
+              <i class="ri-lock-line"></i>
+            </div>
+            <button type="submit" class="main-btn">Get Started</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <script src="j.js"></script>
+  </body>
+</html>
